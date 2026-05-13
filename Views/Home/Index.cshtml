@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+    <a class="navbar-brand" href="/">Simple Bank App</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" asp-controller="Home" asp-action="Index">
+                    Home
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-controller="Bank" asp-action="Index">
+                    Accounts
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-controller="Bank" asp-action="Create">
+                    Create Account
+                </a>
+            </li>
+
+        </ul>
+    </div>
+</nav>
+
+<div class="text-center mt-5">
+    <h1 class="display-4">Welcome to Simple Bank App</h1>
+
+    <p class="lead">
+        A beginner ASP.NET Core MVC Banking Project using MySQL
+    </p>
+
+    <a asp-controller="Bank"
+       asp-action="Index"
+       class="btn btn-primary mt-3">
+        View Accounts
+    </a>
+</div>

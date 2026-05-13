@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Login";
+}
+
+<nav class="navbar navbar-dark bg-dark px-3">
+    <a class="navbar-brand" href="/">Bank App</a>
+
+    <div>
+        <a href="/Auth/Login" class="btn btn-outline-light btn-sm">Login</a>
+        <a href="/Auth/Register" class="btn btn-success btn-sm">Create Account</a>
+    </div>
+</nav>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+
+            <h2 class="mb-3">Login</h2>
+
+            <form method="post">
+
+                <input name="email" class="form-control mb-2" placeholder="Email" />
+
+                <input name="password" type="password" class="form-control mb-3" placeholder="Password" />
+
+                <button class="btn btn-primary w-100">Login</button>
+
+            </form>
+
+        </div>
+    </div>
+</div>

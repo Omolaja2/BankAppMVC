@@ -1,0 +1,32 @@
+@model BankMvcApp.Models.BankAccount
+
+<h2>Withdraw Money</h2>
+
+<div class="card p-4">
+
+    <h4>@Model.AccountName</h4>
+
+    <h5>Current Balance: ₦@Model.Balance</h5>
+
+    <hr />
+
+    <form method="post">
+
+        <input type="hidden" name="id" value="@Model.Id" />
+
+        <div class="mb-3">
+            <label>Amount</label>
+
+            <input type="number"
+                   name="amount"
+                   class="form-control"
+                   required />
+        </div>
+
+        <button type="submit" class="btn btn-warning">
+            Withdraw
+        </button>
+
+    </form>
+
+</div>

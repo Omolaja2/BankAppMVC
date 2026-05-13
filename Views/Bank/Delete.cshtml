@@ -1,0 +1,30 @@
+@model BankMvcApp.Models.BankAccount
+
+<h2>Delete Account</h2>
+
+<div class="alert alert-danger">
+
+    <h4>
+        Are you sure you want to delete
+        @Model.AccountName ?
+    </h4>
+
+</div>
+
+<form asp-action="DeleteConfirmed" method="post">
+
+    <input type="hidden"
+           name="id"
+           value="@Model.Id" />
+
+    <button type="submit"
+            class="btn btn-danger">
+        Yes Delete
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Cancel
+    </a>
+
+</form>

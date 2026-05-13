@@ -1,0 +1,17 @@
+@model BankMvcApp.Models.BankAccount
+
+<h2>Account Details</h2>
+
+<div class="card p-4">
+
+    <h4>Account Name: @Model.AccountName</h4>
+
+    <h4>Balance: ₦@Model.Balance</h4>
+
+</div>
+
+<br />
+
+<a asp-action="Index" class="btn btn-secondary">
+    Back
+</a>
